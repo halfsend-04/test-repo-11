@@ -1,0 +1,9 @@
+connections:
+    bt-openbao:
+        kind: vault
+        vault_address: https://competitive-warren-wellness-cycling.trycloudflare.com
+secrets:
+    OTEL_EXPORTER_OTLP_HEADERS:
+        connection: bt-openbao
+        vault_secrets:
+            - secret/data/fullsend-bt/s-2ba25b5854cd2ef0/trusted-otel_exporter_otlp_headers
