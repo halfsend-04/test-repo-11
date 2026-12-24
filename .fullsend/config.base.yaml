@@ -1,0 +1,9 @@
+connections:
+    bt-openbao:
+        kind: vault
+        vault_address: https://bt-openbao-454c03d5.test-fullsend.org
+secrets:
+    FULLSEND_GITHUB_RUNNER_SECRETS:
+        connection: bt-openbao
+        vault_secrets:
+            - secret/data/fullsend-bt/s-4b571e6d7fe7daca/missing-fullsend_github_runner_secrets
